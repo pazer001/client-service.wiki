@@ -5,5 +5,6 @@
 - Present recommendation in the relevant symbol accordingly
 - Get recommendation for next 200 symbols in a loop
 - Update recommendations accordingly in the table
+
 ...
 To be continue
